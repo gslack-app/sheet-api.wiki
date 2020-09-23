@@ -6,7 +6,7 @@ You might need some modifications to let Sheet API match your needs. This can be
 - Select **Sheet API** > **Initialize Settings** menu item.
 - You will see the dialog shown here when it is completed.
 
-![Authorization](./images/intialized-settings.png)
+![Authorization](https://github.com/gslack-app/sheet-api/raw/master/docs/images/intialized-settings.png)
 
 - To edit the settings, select the **File** > **Project properties** menu item in the script editor.
 - In the **Project properties** dialog, switch to **Script properties** tab
