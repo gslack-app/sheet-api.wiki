@@ -28,11 +28,11 @@ Apps Script requires user authorization to access private data from built-in Goo
 - Refresh page by pressing **F5**
 - Select **Sheet API** > **Authorize** menu item.
 
-![Authorization](./images/menu.png)
+![Authorization](https://github.com/gslack-app/sheet-api/raw/master/docs/images/menu.png)
 
 - You'll see one of the authorization dialogs shown here when it is run.
 
-![Authorization](./images/new-auth.png)
+![Authorization](https://github.com/gslack-app/sheet-api/raw/master/docs/images/new-auth.png)
 
 ## Deploy Sheet API
 
